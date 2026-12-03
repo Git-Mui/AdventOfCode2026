@@ -13,5 +13,6 @@ for color in input:
 
 print(total)
 
+part2: int = len(input * 6) - 5
 
-with 
+print(part2)
